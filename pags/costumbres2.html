@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Costumbres de Halloween</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .halloween-bg {
+            background: linear-gradient(135deg, #1a1a1a 0%, #2d1b00 100%);
+            color: #f0f0f0;
+            min-height: 100vh;
+        }
+        
+        .orange-accent {
+            color: #ff7518;
+        }
+        
+        .purple-accent {
+            color: #8a2be2;
+        }
+        
+        .custom-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            border: 1px solid rgba(255, 117, 24, 0.3);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+            transition: all 0.3s ease;
+        }
+        
+        .custom-card:hover {
+            transform: translateY(-5px);
+            border-color: #ff7518;
+        }
+        
+        .accordion-halloween .accordion-item {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 117, 24, 0.3);
+            margin-bottom: 1rem;
+            border-radius: 10px;
+        }
+        
+        .accordion-halloween .accordion-button {
+            background: linear-gradient(135deg, #2d1b00, #1a1a1a);
+            color: #ff7518;
+            font-weight: bold;
+        }
+        
+        .accordion-halloween .accordion-button:not(.collapsed) {
+            background: linear-gradient(135deg, #ff7518, #8a2be2);
+            color: white;
+        }
+        
+        .table-halloween {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        
+        .table-halloween th {
+            background: linear-gradient(135deg, #ff7518, #8a2be2);
+            color: white;
+            border: none;
+        }
+        
+        .table-halloween td {
+            border-color: rgba(255, 117, 24, 0.2);
+            color: #f0f0f0;
+        }
+        
+        .badge-halloween {
+            background: linear-gradient(135deg, #ff7518, #8a2be2);
+        }
+        
+        .floating {
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        .progress-halloween {
+            height: 20px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        
+        .progress-halloween .progress-bar {
+            background: linear-gradient(90deg, #ff7518, #8a2be2);
+        }
+        
+        .carousel-custom .carousel-item img {
+            height: 400px;
+            object-fit: cover;
+            border-radius: 15px;
+        }
+        
+        .carousel-custom .carousel-caption {
+            background: rgba(0, 0, 0, 0.7);
+            border-radius: 10px;
+            padding: 1rem;
+        }
+        
+        .list-group-halloween .list-group-item {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 117, 24, 0.3);
+            color: #f0f0f0;
+            margin-bottom: 0.5rem;
+            border-radius: 8px;
+        }
+        p{
+          color: wheat;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        .footer {
+            background: #1a1a1a;
+            color: #ff7518;
+            padding: 1.5rem 0;
+            text-align: center;
+            margin-top: 3rem;
+        }
+    </style>
+</head>
+<body class="halloween-bg">
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="fas fa-ghost me-2"></i>Menu
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html">
+                            <i class="fas fa-home me-1"></i>Principal
+                        </a>
+                    </li>
+                    
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            <i class="fas fa-bread-slice me-1"></i>Todos Santos
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="todos1.html">Historia</a></li>
+                            <li><a class="dropdown-item" href="costumbres1.html">Costumbres</a></li>
+                            <li><a class="dropdown-item" href="gastronomia1.html">Gastronomía</a></li>
+                            <li><a class="dropdown-item" href="curiosidades1.html">Curiosidades</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown">
+                            <i class="fas fa-ghost me-1"></i>Halloween
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="halloween.html">Historia</a></li>
+                            <li><a class="dropdown-item active" href="costumbres2.html">Costumbres</a></li>
+                            <li><a class="dropdown-item" href="gastronomia2.html">Gastronomía</a></li>
+                            <li><a class="dropdown-item" href="curiosidades2.html">Curiosidades</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="contactos.html">
+                            <i class="fas fa-envelope me-1"></i>Contactos
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contenido Principal -->
+    <div class="container py-4">
+        <!-- Header -->
+        <div class="text-center mb-5">
+            <h1 class="display-4 fw-bold orange-accent">
+                <i class="fas fa-ghost me-3 floating"></i>
+                Costumbres de Halloween
+                <i class="fas fa-hat-wizard ms-3 floating"></i>
+            </h1>
+            <p class="lead purple-accent">Tradiciones y rituales que hacen única esta celebración</p>
+        </div>
+
+        
+
+        <!-- Acordeón de Costumbres -->
+        <div class="row mb-5">
+            <div class="col-lg-8 mx-auto">
+                <h3 class="orange-accent text-center mb-4">
+                    <i class="fas fa-book-open me-2"></i>Costumbres Principales
+                </h3>
+                <div class="accordion accordion-halloween" id="costumbresAccordion">
+                    
+                    <!-- Truco o Trato -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#trucoTrato">
+                                <i class="fas fa-candy-cane me-3"></i>Truco o Trato (Trick or Treat)
+                            </button>
+                        </h2>
+                        <div id="trucoTrato" class="accordion-collapse collapse show" data-bs-parent="#costumbresAccordion">
+                            <div class="accordion-body">
+                                <p>Los niños visitan casas vecinas diciendo "¡Truco o trato!" para recibir dulces. Esta tradición evolucionó del "souling" medieval.</p>
+                                <div class="row mt-3">
+                                    <div class="col-md-6">
+                                        <ul class="list-group list-group-halloween">
+                                            <li class="list-group-item">
+                                                <i class="fas fa-candy text-warning me-2"></i>
+                                                Caramelos y chocolates
+                                            </li>
+                                            <li class="list-group-item">
+                                                <i class="fas fa-bag-shopping text-warning me-2"></i>
+                                                Bolsas decorativas
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <ul class="list-group list-group-halloween">
+                                            <li class="list-group-item">
+                                                <i class="fas fa-clock text-warning me-2"></i>
+                                                18:00 - 21:00 hrs
+                                            </li>
+                                            <li class="list-group-item">
+                                                <i class="fas fa-map-marker-alt text-warning me-2"></i>
+                                                Barrios residenciales
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Calabazas Talladas -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#calabazas">
+                                <i class="fas fa-pumpkin me-3"></i>Jack-o'-Lanterns
+                            </button>
+                        </h2>
+                        <div id="calabazas" class="accordion-collapse collapse" data-bs-parent="#costumbresAccordion">
+                            <div class="accordion-body">
+                                <p class="par">Calabazas talladas con caras terroríficas e iluminadas con velas en su interior. Originalmente se usaban nabos en Irlanda.</p>
+                                <div class="alert alert-dark mt-3">
+                                    <i class="fas fa-lightbulb text-warning me-2"></i>
+                                    <strong>Dato curioso:</strong> La tradición viene de la leyenda irlandesa de "Jack el Tacaño"
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Disfraces -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#disfraces">
+                                <i class="fas fa-mask me-3"></i>Disfraces
+                            </button>
+                        </h2>
+                        <div id="disfraces" class="accordion-collapse collapse" data-bs-parent="#costumbresAccordion">
+                            <div class="accordion-body">
+                                <p>Personas de todas las edades se disfrazan de personajes terroríficos, superhéroes o figuras populares.</p>
+                                
+                                <table class="table table-hover table-halloween mt-3">
+                                    <thead>
+                                        <tr>
+                                            <th>Tipos de Disfraces</th>
+                                            <th>Popularidad</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>Personajes de terror</td>
+                                            <td>
+                                                <span class="badge badge-halloween">Alta</span>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>Superhéroes</td>
+                                            <td>
+                                                <span class="badge badge-halloween">Media</span>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>Personajes de películas</td>
+                                            <td>
+                                                <span class="badge badge-halloween">Alta</span>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>Disfraces cómicos</td>
+                                            <td>
+                                                <span class="badge badge-halloween">Media</span>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Decoraciones -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#decoraciones">
+                                <i class="fas fa-spider me-3"></i>Decoraciones
+                            </button>
+                        </h2>
+                        <div id="decoraciones" class="accordion-collapse collapse" data-bs-parent="#costumbresAccordion">
+                            <div class="accordion-body">
+                                <p>Casas y calles se decoran con elementos espeluznantes como telarañas, fantasmas, esqueletos y calabazas.</p>
+                                <div class="row text-center mt-3">
+                                    <div class="col-4">
+                                        <i class="fas fa-ghost text-warning display-6"></i>
+                                        <p class="small mt-2">Fantasmas</p>
+                                    </div>
+                                    <div class="col-4">
+                                        <i class="fas fa-skull text-warning display-6"></i>
+                                        <p class="small mt-2">Esqueletos</p>
+                                    </div>
+                                    <div class="col-4">
+                                        <i class="fas fa-spider text-warning display-6"></i>
+                                        <p class="small mt-2">Telarañas</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Carrusel de Tradiciones -->
+        <div class="row mb-5">
+            <div class="col-12">
+                <div class="custom-card p-4">
+                    <h3 class="orange-accent text-center mb-4">
+                        <i class="fas fa-images me-2"></i>Tradiciones alrededor del Mundo
+                    </h3>
+                    <div id="tradicionesCarousel" class="carousel slide carousel-custom" data-bs-ride="carousel">
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#tradicionesCarousel" data-bs-slide-to="0" class="active"></button>
+                            <button type="button" data-bs-target="#tradicionesCarousel" data-bs-slide-to="1"></button>
+                            <button type="button" data-bs-target="#tradicionesCarousel" data-bs-slide-to="2"></button>
+                        </div>
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <img src="https://m.media-amazon.com/images/I/81npVLGSFYL._UF894,1000_QL80_.jpg" 
+                                     class="d-block w-100" alt="Truco o trato">
+                                <div class="carousel-caption">
+                                    <h5>Truco o Trato en USA</h5>
+                                    <p>Niños recorriendo barrios residenciales</p>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <img src="https://images.unsplash.com/photo-1508361001413-7a9dca21d08a?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" 
+                                     class="d-block w-100" alt="Calabazas talladas">
+                                <div class="carousel-caption">
+                                    <h5>Calabazas Iluminadas</h5>
+                                    <p>Jack-o'-Lanterns decorando hogares</p>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <img src="../img/h1.webp" 
+                                     class="d-block w-100" alt="Fiesta de disfraces">
+                                <div class="carousel-caption">
+                                    <h5>Fiestas de Disfraces</h5>
+                                    <p>Adultos y niños celebrando con atuendos creativos</p>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#tradicionesCarousel" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon"></span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#tradicionesCarousel" data-bs-slide="next">
+                            <span class="carousel-control-next-icon"></span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p class="mb-0">
+                <i class="far fa-copyright me-1"></i> 2025 | Rosa Aguilar. Todos los derechos reservados.
+            </p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

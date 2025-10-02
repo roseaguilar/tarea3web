@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gastronomía de Halloween</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .halloween-bg {
+            background: linear-gradient(135deg, #1a1a1a 0%, #2d1b00 100%);
+            color: #f0f0f0;
+            min-height: 100vh;
+        }
+        
+        .orange-accent {
+            color: #ff7518;
+        }
+        
+        .purple-accent {
+            color: #8a2be2;
+        }
+        
+        .food-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            border: 1px solid rgba(255, 117, 24, 0.3);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+            transition: all 0.3s ease;
+            height: 100%;
+        }
+        
+        .food-card:hover {
+            transform: translateY(-5px);
+            border-color: #ff7518;
+        }
+        
+        .nav-pills-halloween .nav-link {
+            color: #ff7518;
+            border: 1px solid #ff7518;
+            margin: 0.5rem;
+            border-radius: 25px;
+        }
+        
+        .nav-pills-halloween .nav-link.active {
+            background: linear-gradient(135deg, #ff7518, #8a2be2);
+            color: white;
+            border: none;
+        }
+        
+        .floating {
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        .ingredient-list {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 10px;
+            padding: 1rem;
+        }
+        
+        .recipe-step {
+            border-left: 3px solid #ff7518;
+            padding-left: 1rem;
+            margin-bottom: 1rem;
+        }
+        
+        .food-image {
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+        
+        .nutrition-badge {
+            background: linear-gradient(135deg, #ff7518, #8a2be2);
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        .footer {
+            background: #1a1a1a;
+            color: #ff7518;
+            padding: 1.5rem 0;
+            text-align: center;
+            margin-top: 3rem;
+        }
+    </style>
+</head>
+<body class="halloween-bg">
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="fas fa-ghost me-2"></i>Menu
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html">
+                            <i class="fas fa-home me-1"></i>Principal
+                        </a>
+                    </li>
+                    
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            <i class="fas fa-bread-slice me-1"></i>Todos Santos
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="todos1.html">Historia</a></li>
+                            <li><a class="dropdown-item" href="costumbres1.html">Costumbres</a></li>
+                            <li><a class="dropdown-item" href="gastronomia1.html">Gastronomía</a></li>
+                            <li><a class="dropdown-item" href="curiosidades1.html">Curiosidades</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown">
+                            <i class="fas fa-ghost me-1"></i>Halloween
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="halloween.html">Historia</a></li>
+                            <li><a class="dropdown-item" href="costumbres2.html">Costumbres</a></li>
+                            <li><a class="dropdown-item active" href="gastronomia2.html">Gastronomía</a></li>
+                            <li><a class="dropdown-item" href="curiosidades2.html">Curiosidades</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="contactos.html">
+                            <i class="fas fa-envelope me-1"></i>Contactos
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contenido Principal -->
+    <div class="container py-4">
+        <!-- Header -->
+        <div class="text-center mb-5">
+            <h1 class="display-4 fw-bold orange-accent">
+                <i class="fas fa-utensils me-3 floating"></i>
+                Gastronomía de Halloween
+                <i class="fas fa-candy-cane ms-3 floating"></i>
+            </h1>
+            <p class="lead purple-accent">Delicias espeluznantes y dulces terroríficos</p>
+        </div>
+
+        <!-- Navegación por Categorías -->
+        <div class="row mb-5">
+            <div class="col-12">
+                <div class="text-center">
+                    <ul class="nav nav-pills nav-pills-halloween justify-content-center" id="foodCategories">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#dulces" data-bs-toggle="tab">
+                                <i class="fas fa-candy-cane me-2"></i>Dulces
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#postres" data-bs-toggle="tab">
+                                <i class="fas fa-ice-cream me-2"></i>Postres
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#bebidas" data-bs-toggle="tab">
+                                <i class="fas fa-glass-whiskey me-2"></i>Bebidas
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#salados" data-bs-toggle="tab">
+                                <i class="fas fa-pizza-slice me-2"></i>Salados
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Contenido de Categorías -->
+        <div class="tab-content">
+            <!-- Dulces -->
+            <div class="tab-pane fade show active" id="dulces">
+                <div class="row g-4">
+                    <!-- Caramelos de Halloween -->
+                    <div class="col-md-6">
+                        <div class="food-card">
+                            <div class="card-body">
+                                <div class="row">
+                                    <div class="col-md-4">
+                                        <img src="https://www.wellpower.org/wp-content/uploads/2024/10/Halloween-candy.jpg" 
+                                             class="food-image w-100" alt="Caramelos de Halloween">
+                                    </div>
+                                    <div class="col-md-8">
+                                        <h4 class="orange-accent">Caramelos Variados</h4>
+                                        <p>Mezcla de dulces tradicionales como ositos de goma, chocolates y caramelos duros.</p>
+                                        <div class="d-flex gap-2 mb-3">
+                                            <span class="nutrition-badge">🎃 Popular</span>
+                                            <span class="nutrition-badge">⭐ Favorito</span>
+                                        </div>
+                                        <div class="ingredient-list">
+                                            <h6 class="purple-accent">Ingredientes comunes:</h6>
+                                            <div class="row">
+                                                <div class="col-6">
+                                                    <small>• Azúcar</small><br>
+                                                    <small>• Colorantes</small>
+                                                </div>
+                                                <div class="col-6">
+                                                    <small>• Saborizantes</small><br>
+                                                    <small>• Gelatina</small>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Manzanas Acarameladas -->
+                    <div class="col-md-6">
+                        <div class="food-card">
+                            <div class="card-body">
+                                <div class="row">
+                                    <div class="col-md-4">
+                                        <img src="https://comedera.com/wp-content/uploads/sites/9/2022/10/manzanas-acarameladas.jpg?w=500&h=500&crop=1" 
+                                             class="food-image w-100" alt="Manzanas acarameladas">
+                                    </div>
+                                    <div class="col-md-8">
+                                        <h4 class="orange-accent">Manzanas Acarameladas</h4>
+                                        <p>Manzanas cubiertas con caramelo rojo brillante, tradición que data del siglo XIX.</p>
+                                        <div class="d-flex gap-2 mb-3">
+                                            <span class="nutrition-badge">🍎 Clásico</span>
+                                            <span class="nutrition-badge">⏱️ 30 min</span>
+                                        </div>
+                                        <div class="recipe-step">
+                                            <small><strong>Preparación:</strong> Derretir caramelo, sumergir manzanas y dejar enfriar.</small>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Postres -->
+            <div class="tab-pane fade" id="postres">
+                <div class="row g-4">
+                    <!-- Tarta de Calabaza -->
+                    <div class="col-md-6">
+                        <div class="food-card">
+                            <div class="card-body">
+                                <h4 class="orange-accent">🎃 Tarta de Calabaza</h4>
+                                <p>Postre tradicional americano hecho con puré de calabaza y especias.</p>
+                                
+                                <div class="row mt-3">
+                                    <div class="col-6">
+                                        <h6 class="purple-accent">Ingredientes:</h6>
+                                        <small>• Puré de calabaza</small><br>
+                                        <small>• Canela</small><br>
+                                        <small>• Nuez moscada</small>
+                                    </div>
+                                    <div class="col-6">
+                                        <h6 class="purple-accent">Tiempo:</h6>
+                                        <small>⏱️ 1 hora</small><br>
+                                        <small>👥 8 porciones</small><br>
+                                        <small>🔥 180°C</small>
+                                    </div>
+                                </div>
+                                
+                                <div class="mt-3">
+                                    <h6 class="purple-accent">Preparación:</h6>
+                                    <div class="recipe-step">
+                                        <small>1. Mezclar todos los ingredientes</small>
+                                    </div>
+                                    <div class="recipe-step">
+                                        <small>2. Verter en molde para tarta</small>
+                                    </div>
+                                    <div class="recipe-step">
+                                        <small>3. Hornear 45-50 minutos</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Cupcakes de Halloween -->
+                    <div class="col-md-6">
+                        <div class="food-card">
+                            <div class="card-body">
+                                <h4 class="orange-accent">🧁 Cupcakes Terroríficos</h4>
+                                <p>Magdalenas decoradas con motivos de Halloween como fantasmas y telarañas.</p>
+                                
+                                <div class="row mt-3">
+                                    <div class="col-6">
+                                        <h6 class="purple-accent">Decoraciones:</h6>
+                                        <small>• Fondant negro</small><br>
+                                        <small>• Glaseado naranja</small><br>
+                                        <small>• Chispas de chocolate</small>
+                                    </div>
+                                    <div class="col-6">
+                                        <h6 class="purple-accent">Dificultad:</h6>
+                                        <div class="progress mt-1" style="height: 8px;">
+                                            <div class="progress-bar bg-warning" style="width: 60%"></div>
+                                        </div>
+                                        <small>Media</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bebidas -->
+            <div class="tab-pane fade" id="bebidas">
+                <div class="row g-4">
+                    <!-- Ponche de Halloween -->
+                    <div class="col-md-6">
+                        <div class="food-card">
+                            <div class="card-body">
+                                <h4 class="orange-accent">🍹 Ponche de Bruja</h4>
+                                <p>Bebida refrescante con frutas y ginger ale, perfecta para fiestas.</p>
+                                
+                                <div class="row text-center mt-3">
+                                    <div class="col-4">
+                                        <i class="fas fa-lemon text-warning display-6"></i>
+                                        <small>Cítrico</small>
+                                    </div>
+                                    <div class="col-4">
+                                        <i class="fas fa-wine-bottle text-warning display-6"></i>
+                                        <small>Refrescante</small>
+                                    </div>
+                                    <div class="col-4">
+                                        <i class="fas fa-clock text-warning display-6"></i>
+                                        <small>15 min</small>
+                                    </div>
+                                </div>
+                                
+                                <div class="ingredient-list mt-3">
+                                    <h6 class="purple-accent">Ingredientes:</h6>
+                                    <div class="row">
+                                        <div class="col-6">
+                                            <small>• Jugo de naranja</small><br>
+                                            <small>• Ginger ale</small>
+                                        </div>
+                                        <div class="col-6">
+                                            <small>• Frutas en trozos</small><br>
+                                            <small>• Hielo</small>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Chocolate Caliente -->
+                    <div class="col-md-6">
+                        <div class="food-card">
+                            <div class="card-body">
+                                <h4 class="orange-accent">☕ Chocolate de Fantasma</h4>
+                                <p>Chocolate caliente con malvaviscos y decoración espeluznante.</p>
+                                
+                                <div class="d-flex gap-2 mb-3">
+                                    <span class="nutrition-badge">🔥 Caliente</span>
+                                    <span class="nutrition-badge">🍫 Chocolate</span>
+                                    <span class="nutrition-badge">⏱️ 10 min</span>
+                                </div>
+                                
+                                <div class="recipe-step">
+                                    <small><strong>Tip:</strong> Usa malvaviscos pequeños para hacer caras de fantasma.</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Salados -->
+            <div class="tab-pane fade" id="salados">
+                <div class="row g-4">
+                    <!-- Dedos de Bruja -->
+                    <div class="col-md-6">
+                        <div class="food-card">
+                            <div class="card-body">
+                                <h4 class="orange-accent">👻 Dedos de Bruja</h4>
+                                <p>Salchichas envueltas en masa de hojaldre con forma de dedos.</p>
+                                
+                                <div class="row mt-3">
+                                    <div class="col-6">
+                                        <h6 class="purple-accent">Ingredientes:</h6>
+                                        <small>• Salchichas</small><br>
+                                        <small>• Masa de hojaldre</small><br>
+                                        <small>• Almendras</small>
+                                    </div>
+                                    <div class="col-6">
+                                        <h6 class="purple-accent">Preparación:</h6>
+                                        <small>1. Enrollar salchichas</small><br>
+                                        <small>2. Formar dedos</small><br>
+                                        <small>3. Hornear 20 min</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Pizza de Calabaza -->
+                    <div class="col-md-6">
+                        <div class="food-card">
+                            <div class="card-body">
+                                <h4 class="orange-accent">🍕 Pizza Espeluznante</h4>
+                                <p>Pizza decorada con ingredientes formando caras terroríficas.</p>
+                                
+                                <div class="d-flex gap-2 mb-3">
+                                    <span class="nutrition-badge">🧀 Queso</span>
+                                    <span class="nutrition-badge">🍅 Salsa</span>
+                                    <span class="nutrition-badge">👁️ Creativo</span>
+                                </div>
+                                
+                                <div class="recipe-step">
+                                    <small>Usa aceitunas para ojos y pimientos para bocas sangrientas.</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tips Importantes -->
+        <div class="row mt-5">
+            <div class="col-12">
+                <div class="food-card">
+                    <div class="card-body">
+                        <h3 class="orange-accent text-center mb-4">
+                            <i class="fas fa-lightbulb me-2"></i>Consejos de Seguridad Alimentaria
+                        </h3>
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="alert alert-warning">
+                                    <h6><i class="fas fa-exclamation-triangle me-2"></i>Dulces Empaquetados</h6>
+                                    <small class="mb-0">Siempre revisa que los dulces estén correctamente empaquetados antes de consumirlos.</small>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="alert alert-info">
+                                    <h6><i class="fas fa-allergies me-2"></i>Alergias Alimentarias</h6>
+                                    <small class="mb-0">Informa a los invitados sobre ingredientes que puedan causar alergias.</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p class="mb-0">
+                <i class="far fa-copyright me-1"></i> 2025 | Rosa Aguilar. Todos los derechos reservados.
+            </p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

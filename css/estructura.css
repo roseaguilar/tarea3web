@@ -1,0 +1,71 @@
+p {
+    margin: 20px; /* Reduje el margen para que se vea mejor */
+    padding: 0 15px; /* Añadí padding para que el texto no toque los bordes */
+    text-align: justify;
+}
+
+.par {
+    margin: 20px; /* Reduje el margen para que se vea mejor */
+    padding: 0 15px; /* Añadí padding para que el texto no toque los bordes */
+    text-align: justify;
+    color: white;
+}
+h1, h3, h4,h5 {
+    padding-left: 35px; /* Añadí padding para alinear con los párrafos */
+    padding-top: 20px;
+    color:white;
+    text-align: center;
+}
+.mm{
+    color: black;
+}
+.padre {
+    background-color: darkmagenta;
+    display: grid;
+    grid-gap: 10px;
+    grid-template-columns: 3fr 1fr; /* Cambié a 3fr 1fr para un mejor balance */
+    grid-template-rows: auto 1fr auto; /* Filas automáticas para header/footer y flexible para el contenido */
+    min-height: 100vh; /* Para que ocupe toda la altura de la pantalla */
+}
+
+.menu {
+    background-color: rgb(255, 255, 255);
+    grid-column: 1 / 3;
+    grid-row: 1 / 2;
+    padding: 10px; /* Reduje el padding para un menú más compacto */
+}
+
+.contenido {
+    background-color: rgb(220, 22, 128);
+    grid-column: 1 / 2;
+    grid-row: 2 / 3;
+}
+
+.ads {
+    background-color: rgb(44, 151, 135);
+    grid-column: 2 / 3;
+    grid-row: 2 / 3;
+}
+
+.pie {
+    background-color: rgb(225, 111, 17);
+    grid-column: 1 / 3;
+    grid-row: 3 / 4;
+    padding: 20px; /* Reduje el padding */
+    text-align: center;
+    color: white; /* Añadí color de texto para mejor contraste */
+}
+#carouselExampleSlidesOnly {
+  max-width: 600px;
+  margin: auto;
+}
+#carouselExampleSlidesOnly img {
+  height: 300px;
+  object-fit: cover;
+}
+#accordionExample {
+  max-width: 800px;
+  margin: auto;
+}
+
+

@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/estructura.css">
+</head>
+<body>
+    <div class="padre" class="container-fluid">
+        <div class="menu" class="container-fluid">
+            <!--Navbar-->
+            <nav class="navbar navbar-expand-lg bg-light">
+                <div class="container-fluid">
+                  <a class="navbar-brand" href="#">Menu</a>
+                  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                  </button>
+                  <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                    <ul class="navbar-nav">
+                      <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="../index.html">Principal</a>
+                      </li>
+                      
+                      <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                          Todos Santos
+                        </a>
+                        <ul class="dropdown-menu">
+                          <li><a class="dropdown-item" href="todos1.html">Historia</a></li>
+                          <li><a class="dropdown-item" href="costumbres1.html">Costumbres</a></li>
+                          <li><a class="dropdown-item" href="gastronomia1.html">Gastronomia</a></li>
+                          <li><a class="dropdown-item" href="curiosidades1.html">Curiosidades</a></li>
+                        </ul>
+                      </li>
+
+
+                      <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                          Halloween
+                        </a>
+                        <ul class="dropdown-menu">
+                          <li><a class="dropdown-item" href="halloween.html">Historia</a></li>
+                          <li><a class="dropdown-item" href="costumbres2.html">Costumbres</a></li>
+                          <li><a class="dropdown-item" href="gastronomia2.html">Gastronomia</a></li>
+                          <li><a class="dropdown-item" href="curiosidades2.html">Curiosidades</a></li>
+                        </ul>
+                      </li>
+
+                      <li class="nav-item">
+                        <a class="nav-link" href="contactos.html">Contactos</a>
+                      </li>
+                      
+                    </ul>
+                  </div>
+                </div>
+              </nav>
+              <!--Hasta aqui-->
+        </div>
+        <div class="contenido" class="container-fluid"><style>
+        .hero {
+            background: linear-gradient(rgba(139, 69, 19, 0.8), rgba(101, 67, 33, 0.8));
+            color: white;
+            padding: 80px 0;
+        }
+        .card-curiosidad {
+            transition: transform 0.3s;
+            border: none;
+        }
+        .card-curiosidad:hover {
+            transform: translateY(-5px);
+        }
+        .badge-curiosidad {
+            background-color: #8B4513;
+        }
+
+    </style>
+
+
+    <!-- Header -->
+    <header class="hero text-center">
+        <div class="container">
+            <h1 class="display-5 fw-bold">Curiosidades de Todos Santos</h1>
+            <p class="lead"><center>Datos fascinantes de esta tradición boliviana</center></p>
+        </div>
+    </header>
+
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="card card-curiosidad shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title">👶 Tantawawas con Nombre</h5>
+                            <p class="card-text">Cada pan lleva el nombre del difunto que representa y se decora según su personalidad.</p>
+                            <span class="badge badge-curiosidad text-white">Tradición</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6">
+                    <div class="card card-curiosidad shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title">🎵 Coplas por Pan</h5>
+                            <p class="card-text">Los niños cantan coplas tradicionales a cambio de tantawawas.</p>
+                            <span class="badge badge-curiosidad text-white">Música</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="card card-curiosidad shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title">🐎 Caballos de Pan</h5>
+                            <p class="card-text">Las almas montan estos caballos de masa para su viaje anual.</p>
+                            <span class="badge badge-curiosidad text-white">Transporte</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="card card-curiosidad shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title">🪜 Escaleritas Espirituales</h5>
+                            <p class="card-text">Representan el camino de ida y vuelta de las almas.</p>
+                            <span class="badge badge-curiosidad text-white">Símbolo</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lista de Datos Rápidos -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h3 class="mm" class="text-center mb-4">¿Sabías que...?</h3>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <ul class="list-group">
+                        <li class="list-group-item d-flex align-items-center">
+                            <span class="me-3">📏</span>
+                            Algunas tantawawas miden hasta 1 metro de altura
+                        </li>
+                        <li class="list-group-item d-flex align-items-center">
+                            <span class="me-3">💰</span>
+                            Las familias invierten hasta 20% de su presupuesto mensual
+                        </li>
+                        <li class="list-group-item d-flex align-items-center">
+                            <span class="me-3">📜</span>
+                            La tradición tiene más de 200 años de antigüedad
+                        </li>
+                        <li class="list-group-item d-flex align-items-center">
+                            <span class="me-3">🏛️</span>
+                            Es Patrimonio Cultural Inmaterial de Bolivia
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+        </div>
+        <div class="ads" class="container-fluid">
+            <br>
+            <center><h4>Publicidad</h4>
+        <div class="ads" class="container-fluid"><br>
+          <div class="card" style="width: 18rem;">
+            <img src="../img/OIP.webp" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-title">Flores</h5>
+                  <p class="card-text">Dale color a su recuerdo..</p>
+          </div>
+            <div class="card-body">
+              <a href="#" class="card-link">Ver mas</a>
+              <a href="#" class="card-link">No me interesa</a>
+            </div>
+          </div> <br>
+          <div class="container py-4">
+        <div class="card shadow-sm">
+            <div class="card-body text-center">
+                <h4 class="card-title text-warning">
+                    <i class="fas fa-share-alt me-1"></i>
+                    Síguenos en nuestras redes sociales
+                </h4>
+                
+                <div class="row g-2 mt-3">
+                    <div class="col-6">
+                        <a href="#" class="btn btn-outline-primary btn-sm w-100">
+                            <i class="fab fa-facebook-f me-1"></i> Facebook
+                        </a>
+                    </div>
+                    <div class="col-6">
+                        <a href="#" class="btn btn-outline-danger btn-sm w-100">
+                            <i class="fab fa-instagram me-1"></i> Instagram
+                        </a>
+                    </div>
+                    <div class="col-6">
+                        <a href="#" class="btn btn-outline-dark btn-sm w-100">
+                            <i class="fab fa-tiktok me-1"></i> TikTok
+                        </a>
+                    </div>
+                    <div class="col-6">
+                        <a href="#" class="btn btn-outline-success btn-sm w-100">
+                            <i class="fab fa-whatsapp me-1"></i> WhatsApp
+                        </a>
+                    </div>
+                </div>
+
+                <div class="mt-3">
+                    <small class="text-muted">
+                        <i class="fas fa-hashtag text-warning"></i>
+                        #TodosSantosBolivia
+                    </small>
+                </div>
+            </div>
+        </div>
+    </div>
+              <br>
+        </div>
+        </center>
+        </div>
+        <div class="pie" class="container-fluid">
+            © 2025 | Rosa Aguilar. Todos los derechos reservados.
+        </div>
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
